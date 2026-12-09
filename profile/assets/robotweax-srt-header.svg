@@ -12,8 +12,8 @@
 <text x="72" y="267" fill="#FFFFFF" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="400">Intelligence. In every stream.</text>
 <text x="74" y="333" fill="#C3D9ED" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="4">VIDEO · BROADCAST · NETWORKING</text>
 <g font-family="Arial,Helvetica,sans-serif">
-<text x="1240" y="79" fill="#FFFFFF" font-size="30" font-weight="700">Robotweax SRT</text>
-<text x="1240" y="113" fill="#C3D9ED" font-size="18">Secure Reliable Transport</text>
+<text x="1240" y="79" fill="#FFFFFF" font-size="30" font-weight="700">Robotweax Transport</text>
+<text x="1240" y="113" fill="#C3D9ED" font-size="18">SRT protocol implementation</text>
 <text x="1240" y="160" fill="#FFFFFF" font-size="19">Sender</text>
 <text x="1560" y="160" fill="#FFFFFF" font-size="19" text-anchor="end">Receiver</text>
 <path d="M1250 177V342M1550 177V342" stroke="#315782" stroke-width="2"/>
