@@ -2,13 +2,13 @@
 
 We develop software for video streaming, broadcast, networking and intelligent automation. This is the home of our public engineering projects.
 
-### Robotweax SRT
+### Robotweax Transport
 
-An independent, open-source implementation of **Secure Reliable Transport** in C++20, with the public SRT C API. For developers building media applications, integrating SRT, or evaluating transport behavior.
+An independent, open-source implementation of the **Secure Reliable Transport (SRT)** protocol in C++20, with the public SRT C API. Haivision created, open-sourced, and maintains the SRT protocol. For developers building media applications, integrating SRT, or evaluating transport behavior.
 
 Pre-1.0. Compatibility and qualification limits are documented per release.
 
-[Source](https://github.com/Robotweax/srt) · [Releases](https://github.com/Robotweax/srt/releases) · [Examples](https://github.com/Robotweax/srt/tree/main/examples) · [Compatibility](https://github.com/Robotweax/srt/blob/main/docs/compatibility.md)
+[Source](https://github.com/Robotweax/transport) · [Releases](https://github.com/Robotweax/transport/releases) · [Examples](https://github.com/Robotweax/transport/tree/main/examples) · [Compatibility](https://github.com/Robotweax/transport/blob/main/docs/compatibility.md)
 
 ### GNU Radio over SRT
 
@@ -20,7 +20,7 @@ Release candidate. Tests use synthetic signals; acquisition hardware and field r
 
 ### ROS 2 for robotics
 
-The **ROS 2 SRT Bridge** provides a C++20 SDK and ROS 2 Jazzy packages for IMU and joint-state telemetry and durable measurement-rate commands. Telemetry uses freshness checks and latest-sample queues; commands use a persistent journal and recovery checks.
+The **ROS 2 Bridge for SRT** provides a C++20 SDK and ROS 2 Jazzy packages for IMU and joint-state telemetry and durable measurement-rate commands. Telemetry uses freshness checks and latest-sample queues; commands use a persistent journal and recovery checks.
 
 Acceptance is limited to the documented simulator builds. Physical-robot safety, production WAN behavior and hard real-time control are outside that scope.
 
@@ -41,3 +41,5 @@ For bugs and technical feedback, use the relevant project's issue tracker and in
 For integration work and engineering enquiries: **[info@robotweax.ai](mailto:info@robotweax.ai)**.
 
 [Website](https://robotweax.ai/en/) · [Deutsch](https://robotweax.ai/de/) · [LinkedIn](https://www.linkedin.com/company/robotweax/)
+
+SRT is a registered trademark of Haivision Systems Inc. [SRT Alliance trademark terms](https://srtalliance.org/membership-terms/).
