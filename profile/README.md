@@ -4,11 +4,11 @@ We develop software for video streaming, broadcast, networking and intelligent a
 
 ### Robotweax Transport
 
-An independent, open-source implementation of the **Secure Reliable Transport (SRT)** protocol in C++20, with the public SRT C API. Haivision created, open-sourced, and maintains the SRT protocol. For developers building media applications, integrating SRT, or evaluating transport behavior.
+An independent, **MIT-licensed C++20 live media transport library** for broadcast, video streaming, and real-time networking—backwards compatible with **SRT 1.5.7** (`<srt/srt.h>` and HSv5 wire interop), with selectable crypto backends (OpenSSL 3.x, Mbed TLS 3.6, native Windows x64 BCrypt), opt-in AES-GCM authenticated payloads, path MTU reporting, and an engineering direction toward full peer/group authentication and post-quantum safety.
 
-Pre-1.0. Compatibility and qualification limits are documented per release.
+Pre-1.0 (`v0.4.0`, ABI `0.4`). Compatibility and qualification limits are documented per release.
 
-[Source](https://github.com/Robotweax/transport) · [Releases](https://github.com/Robotweax/transport/releases) · [Examples](https://github.com/Robotweax/transport/tree/main/examples) · [Compatibility](https://github.com/Robotweax/transport/blob/main/docs/compatibility.md)
+[Source](https://github.com/Robotweax/transport) · [Releases](https://github.com/Robotweax/transport/releases) · [Security & Roadmap](https://robotweax.ai/en/transport/security/) · [Examples](https://github.com/Robotweax/transport/tree/main/examples) · [Compatibility](https://github.com/Robotweax/transport/blob/main/docs/compatibility.md)
 
 ### GNU Radio over SRT
 
@@ -42,4 +42,4 @@ For integration work and engineering enquiries: **[info@robotweax.ai](mailto:inf
 
 [Website](https://robotweax.ai/en/) · [Deutsch](https://robotweax.ai/de/) · [LinkedIn](https://www.linkedin.com/company/robotweax/)
 
-SRT is a registered trademark of Haivision Systems Inc. [SRT Alliance trademark terms](https://srtalliance.org/membership-terms/).
+Haivision created, open-sourced, and maintains the SRT protocol. SRT is a registered trademark of Haivision Systems Inc. [SRT Alliance trademark terms](https://srtalliance.org/membership-terms/).
